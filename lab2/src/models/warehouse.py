@@ -1,4 +1,4 @@
-"""Warehouse and stock."""
+"""Keeps track of where parts are stored."""
 
 from src.exceptions import InsufficientStockException, CapacityExceededException
 

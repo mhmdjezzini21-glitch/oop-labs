@@ -1,4 +1,4 @@
-"""Top-level plant aggregate."""
+"""This is the central hub. It connects everything together."""
 
 from src.models.people import Employee
 from src.models.parts import Part
